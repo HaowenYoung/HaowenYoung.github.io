@@ -21,7 +21,7 @@ Haowen Yang is a second year PhD student from [Data Science and Analytics Thrust
 He is fortunate to be advised by [Prof. Zishuo Ding](https://personal.hkust-gz.edu.cn/ding/). 
 Previously, he earned his MPhil from [CUHK-Shenzhen](https://www.cuhk.edu.cn/en) where he was fortunate to be advised by [Prof. Pinjia He](https://pinjiahe.github.io/) at the [School of Data Science](https://cs.pku.edu.cn/). Before joining CUHK-Shenzhen, he received his BEng degree from the [College of Automation Engineering](https://cae.nuaa.edu.cn/zdh_en/) at [Nanjing University of Aeronautics and Astronatics (NUAA)](https://www.nuaa.edu.cn/) in 2022.
 
-🔎 His current research interests lie in code efficiency harness, AI infra, and code2video.
+🔎 His research explores the intelligence frontier of **large models getting things done through code**. A recent example is [FrontierVideo](https://frontiervideo.github.io/), the team's code-to-video work in which models produce videos by writing code. The premise is that **code is the language of models** — and, one might even say, the medium through which they interact with the world. Going forward, this line of work extends from the virtual world to the real world: from code that generates videos to code that predicts and generates materials, toward **LLMs for science**. In addition, he focuses on **code efficiency** in software engineering.
 Collaborations and discussions in these domains are welcomed.
 
 
